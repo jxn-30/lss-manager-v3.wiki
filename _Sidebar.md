@@ -3,7 +3,7 @@
 1. [Home](https://github.com/KBOE2/lss-manager-v3/wiki)
 2. [Plugins](https://github.com/KBOE2/lss-manager-v3/wiki/Plugins)  
 2.1. [🇩🇪 AAO-Klick-Zähler](https://github.com/KBOE2/lss-manager-v3/wiki/de:AAO-Klick-Z%C3%A4hler#-aao-klick-z%C3%A4hler)  
-[🇬🇧 Alarm-Regulations-Counter](https://github.com/KBOE2/lss-manager-v3/wiki/de:AAO-Klick-Z%C3%A4hler#-alarm-regulations-counter)  
+[🇬🇧 Alarm-Regulations-Counter](https://github.com/KBOE2/lss-manager-v3/wiki/eng:Alarm-Regulations-Counter)  
 [🇳🇱 AUR-Klik-Teller](https://github.com/KBOE2/lss-manager-v3/wiki/de:AAO-Klick-Z%C3%A4hler#-aur-klik-teller)  
 2.2. [🇩🇪 Center-Map](https://github.com/KBOE2/lss-manager-v3/wiki/Center-Map#-center-map)  
 [🇬🇧 Center-Map](https://github.com/KBOE2/lss-manager-v3/wiki/Center-Map#-center-map-1)  
